@@ -114,7 +114,7 @@
 {{ if .Values.nodeAffinity }}
 {{- .Values.nodeAffinity | toYaml -}}
 {{ end }}
-{{ if .Values.nodeAffinity }}
+{{ if .Values.redisPersistentNodeAffinity  }}
 {{- .Values.redisPersistentNodeAffinity | toYaml -}}
 {{ end }}
 {{ end }}
