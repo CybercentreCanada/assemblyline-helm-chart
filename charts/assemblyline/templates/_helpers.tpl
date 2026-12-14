@@ -110,6 +110,15 @@
 {{ end }}
 {{ end }}
 ---
+{{ define "assemblyline.redisPersistentNodeAffinity" }}
+{{ if .Values.nodeAffinity }}
+{{- .Values.nodeAffinity | toYaml -}}
+{{ end }}
+{{ if .Values.redisPersistentNodeAffinity  }}
+{{- .Values.redisPersistentNodeAffinity | toYaml -}}
+{{ end }}
+{{ end }}
+---
 {{ define "assemblyline.tolerations" }}
 {{ if .Values.tolerations }}
 {{- .Values.tolerations | toYaml -}}
