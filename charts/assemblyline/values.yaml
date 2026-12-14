@@ -31,6 +31,9 @@ retrohuntStorageClass:
 # Overwrites storage size for redis persistent volume. (default: 20Gi)
 redisStorageSize:
 
+# Set the node affinity for persistent Redis statefulset
+redisPersistentNodeAffinity:
+
 # Number of IO thread redis uses
 redisPersistentIOThreads: 1
 redisVolatileIOThreads: 1

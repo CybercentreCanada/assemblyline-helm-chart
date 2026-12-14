@@ -144,7 +144,7 @@ spec:
       serviceAccountName: {{ .Values.coreServiceAccountName }}
       affinity:
         nodeAffinity:
-          {{ include "assemblyline.nodeAffinity" . | indent 10 }}
+          {{ include "assemblyline.redisPersistentNodeAffinity" . | indent 10 }}
       securityContext:
         fsGroup: 1000
       tolerations:
